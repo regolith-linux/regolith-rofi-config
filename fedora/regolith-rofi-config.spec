@@ -12,7 +12,7 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Requires:       plocate
-Requires:       xdg-utils
+Requires:       (xdg-utils and dbus-tools)
 
 %description
 This package adds scripts to Rofi for file search and
@@ -32,5 +32,5 @@ perhaps other utilities in the future.
 /usr/share/rofi
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.3-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.3-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
