@@ -1,3 +1,17 @@
+regolith-rofi-config (1.4.3-2) focal; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging with the updated generator
+
+  [ rego-port-bot ]
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:39:39 -0800
+
 regolith-rofi-config (1.4.3-1) focal; urgency=medium
 
   [ rego-port-bot ]
